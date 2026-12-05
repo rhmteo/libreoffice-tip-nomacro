@@ -4,13 +4,13 @@ A collection of practical, macro-free techniques for doing in LibreOffice what p
 
 ## Topics
 
-- [Find all text inside double quotes and italicize it (no macro)](#find-all-text-inside-double-quotes-and-italicize-it-no-macro)
-- [Jump to a bookmark or cross-reference field by name (no macro)](#jump-to-a-bookmark-or-cross-reference-field-by-name-no-macro)
-- [Draw freehand directly onto your document (no macro)](#draw-freehand-directly-onto-your-document-no-macro)
+- [Find all text inside double quotes and italicize it](#find-all-text-inside-double-quotes-and-italicize-it)
+- [Jump to a bookmark or cross-reference field by name](#jump-to-a-bookmark-or-cross-reference-field-by-name)
+- [Insert a freehand drawing into your document](#insert-a-freehand-drawing-into-your-document)
 
 ---
 
-## Find all text inside double quotes and italicize it (no macro)
+## Find all text inside double quotes and italicize it
 
 **Goal:** select every piece of text wrapped in `"..."` in your document and apply *italics* to all of them at once — without writing a single line of Basic.
 
@@ -52,7 +52,7 @@ Because **Find All** creates multiple independent selections (one per match), th
 
 ---
 
-## Jump to a bookmark or cross-reference field by name (no macro)
+## Jump to a bookmark or cross-reference field by name
 
 **Goal:** move the cursor straight to a specific bookmark or cross-reference field in a long document when you know its name — without scrolling, and without a macro.
 
@@ -88,7 +88,7 @@ A cross-reference field *displays* its resolved value (the referenced number or 
 
 ---
 
-## Draw freehand directly onto your document (no macro)
+## Insert a freehand drawing into your document
 
 **Goal:** hand-draw something (a sketch, an arrow, a signature) and place it in a Writer document — without a macro.
 
