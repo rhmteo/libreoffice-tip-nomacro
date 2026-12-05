@@ -6,6 +6,7 @@ A collection of practical, macro-free techniques for doing in LibreOffice what p
 
 - [Find all text inside double quotes and italicize it (no macro)](#find-all-text-inside-double-quotes-and-italicize-it-no-macro)
 - [Jump to a bookmark or cross-reference field by name (no macro)](#jump-to-a-bookmark-or-cross-reference-field-by-name-no-macro)
+- [Draw freehand directly onto your document (no macro)](#draw-freehand-directly-onto-your-document-no-macro)
 
 ---
 
@@ -84,6 +85,38 @@ A cross-reference field *displays* its resolved value (the referenced number or 
 - **Plain bookmarks:** use the same dropdown and pick the bookmark entry type rather than **Field** — same double-click-to-jump behaviour.
 - **Other object types:** that dropdown also lists headings, tables, images, footnotes, etc., so the Navigator is the general “jump to any named object” tool in Writer.
 - **Long documents:** scroll the field list (ordered as it appears in the document) until you spot the name — there's no separate search box for fields, which is exactly why Ctrl + H feels like it *should* work but can't.
+
+---
+
+## Draw freehand directly onto your document (no macro)
+
+**Goal:** hand-draw something (a sketch, an arrow, a signature) and place it in a Writer document — without a macro.
+
+### The problem
+
+Writer has **no way to draw directly onto the text**. There is no pencil/brush tool that lets you scribble right on the page where your cursor is. The only built-in route is **Insert → Image**, which just *imports* a finished image file — it doesn't let you create the drawing inside Writer at all, and it's clunkier than it needs to be.
+
+### The trick
+
+Do the drawing in any paint app, then **copy → paste** the result straight into Writer. The clipboard carries the drawing as an image, so Writer gets a normal image object — no file saving, no Insert → Image dialog.
+
+### Steps
+
+1. Open your favourite paint app (Paint, Paint.NET, GIMP, Krita, Snipaste, etc.) and draw what you need with its pencil/brush tool.
+2. Select the whole drawing (**Ctrl + A**) and copy it (**Ctrl + C**).
+3. In Writer, click where you want the drawing to go and press **Ctrl + V**.
+
+The sketch lands in the document as an image — resize it by dragging its corners like any other picture.
+
+### Limitation
+
+Once pasted, the drawing is a flat image: **you cannot draw over or edit it inside Writer**. If you need to add more strokes, go back to the paint app, redraw, copy and paste again. The one place you *can* draw over existing page content (including text) is a PDF — export the document as PDF and use a PDF viewer's annotation/drawing tools there.
+
+### Variations
+
+- **Annotate an existing page with its text:** **File → Export As → Export as PDF**, then open the PDF in a viewer with drawing/annotation tools (LibreOffice Draw, Xournal++, Okular) and draw over the whole page — text included.
+- **Transparent background:** if your paint app supports it, keep the canvas transparent so only your strokes appear over the document instead of a white box.
+- **Signature:** draw it once in the paint app with a transparent background, then paste-and-reuse it anywhere you need that signature.
 
 ---
 
