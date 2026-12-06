@@ -7,6 +7,7 @@ A collection of practical, macro-free techniques for doing in LibreOffice what p
 - [Find all text inside double quotes and italicize it](#find-all-text-inside-double-quotes-and-italicize-it)
 - [Jump to a bookmark or cross-reference field by name](#jump-to-a-bookmark-or-cross-reference-field-by-name)
 - [Insert a freehand drawing into your document](#insert-a-freehand-drawing-into-your-document)
+- [Zoom into a slide while presenting in full screen](#zoom-into-a-slide-while-presenting-in-full-screen)
 
 ---
 
@@ -117,6 +118,42 @@ Once pasted, the drawing is a flat image: **you cannot draw over or edit it insi
 - **Annotate an existing page with its text:** **File → Export As → Export as PDF**, then open the PDF in a viewer with drawing/annotation tools (LibreOffice Draw, Xournal++, Okular) and draw over the whole page — text included.
 - **Transparent background:** if your paint app supports it, keep the canvas transparent so only your strokes appear over the document instead of a white box.
 - **Signature:** draw it once in the paint app with a transparent background, then paste-and-reuse it anywhere you need that signature.
+
+---
+
+## Zoom into a slide while presenting in full screen
+
+**Goal:** magnify part of a slide while the presentation is running in full screen — something Impress cannot do with any of its own shortcuts.
+
+### The problem
+
+Impress has **no zoom shortcut during the full-screen slideshow**. The normal zoom keys and gestures (**Ctrl + scroll**, the zoom controls in the status bar) only work in editing view, and once the show starts there is no built-in way to zoom into an area of the slide.
+
+### The trick
+
+Let the **operating system's magnifier** do it instead. The OS magnifier works on top of whatever is on screen, so it zooms the full-screen slideshow just fine — and it has live keyboard shortcuts.
+
+### Steps
+
+1. Start your Impress slideshow as usual (**F5**).
+2. Zoom in with the OS magnifier:
+
+   - **Windows:** press **Win + +** to zoom in, **Win + −** to zoom out
+   - **macOS:** enable *Zoom* under **System Settings → Accessibility → Zoom**, then use the option/set shortcuts you configured (e.g. **⌥⌘=** / **⌥⌘−**)
+   - **Linux (GNOME):** enable *Zoom* under **Accessibility**, shortcuts depend on your desktop config
+
+3. Zoom out again with the magnifier's "out" shortcut when you're done; end the show with **Esc** as normal.
+
+(Exact keys depend on each OS's magnifier configuration — check the accessibility/magnifier settings if the defaults above don't fire.)
+
+### Why it works
+
+The magnifier is an OS-level feature, so it magnifies **any** window — including an exclusive full-screen slideshow that LibreOffice itself can't zoom. Impress never needs to know about it.
+
+### Limitations
+
+- **Fixed zoom levels:** the magnifier steps through its configured zoom factors (e.g. 150 %, 200 % …) — you cannot pick an arbitrary level or micro-zoom between steps.
+- **Needs the OS zoom feature:** the magnifier must be enabled/installed on the machine you're presenting from; it won't follow you to an unknown computer.
 
 ---
 
